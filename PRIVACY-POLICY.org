@@ -1,8 +1,11 @@
-PRIVACY POLICY
 for Z-QRCode by ChaseLi
+
 This Privacy Policy has been effective from Sep 1st, 2018
+
 Please read this Privacy Policy before using our Z-QRCode services because it will tell you how we collect, store, use and disclose your personal information when providing these services to you.
+
 Information We Collect Through Your Use of Our Service
+
 For continuously improve our app and provide more better experiences, We and our service providers may use these log files, tags, and tracking technologies to collect and analyze certain kinds of technical information, including:
 	1.	IP Address
 	2.	Platform Type
